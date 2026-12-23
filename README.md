@@ -24,9 +24,15 @@ flowchart LR
 ## Features
 - Detects CrashLoopBackOff, ImagePullBackOff, OOMKilled and more
 - AI explanations with fallback across several LLM providers
-- Slack and e-mail alerts
 - Read-only chat agent without access to Secrets
 - Monitoring with Prometheus and Grafana, deployed with Helm
+
+## Alerts and notifications
+- Scheduled background scans of every registered cluster
+- Slack and e-mail alerts on new issues
+- Duplicate alerts filtered, with reminders for unresolved issues
+- Notification when an issue is solved
+- Alerts when a cluster scan fails, and when it is restored
 
 ## Multi-cluster access control
 - Several registered clusters, each with its own access list
